@@ -1,13 +1,8 @@
 import type { Mode } from '../types';
-import { brandMark, icon } from '../ui/icons';
 
 export interface HomeActions {
   choose(mode: Mode): void;
   preload(): void;
-}
-
-function sheetContent(): string {
-  return `<span class="name-block"></span><span class="sheet-line"></span><span class="sheet-line short"></span>`;
 }
 
 export function createHomeView(actions: HomeActions): HTMLElement {
@@ -15,71 +10,60 @@ export function createHomeView(actions: HomeActions): HTMLElement {
   root.className = 'screen screen-home';
 
   root.innerHTML = `
-    <header class="topbar">
-      <div class="brand">
-        ${brandMark(30)}
-        <span class="brand-name">Assignment Stealer</span>
-      </div>
-      <span class="privacy-chip">${icon('lock', 15)} On-device</span>
+    <header class="notebook-header">
+      <img src="./favicon.svg" alt="" width="28" height="28" class="notebook-logo" />
+      <span class="notebook-brand">Assignment Stealer</span>
     </header>
 
-    <main class="home-main">
-      <section class="hero">
-        <h1 class="hero-title" tabindex="-1">new Name. <span class="grad-text">Same assignment.</span></h1>
-        <p class="hero-lede">Replace or add your name page. Done on your device.</p>
+    <main class="notebook-main">
+      <section class="notebook-hero">
+        <div class="sticky-note">
+          <span class="sticky-tape" aria-hidden="true"></span>
+          <h1 class="sticky-headline" tabindex="-1">Who did the assignment?</h1>
+        </div>
+
+        <p class="red-note">
+          <span class="red-note-wavy">Let's not get into that.</span>
+          <span class="emoji-shadow">🖐🏻😶</span>
+        </p>
+
+        <p class="notebook-subtext">
+          Give your PDF a fresh first page. Add a new name page or replace an existing one.
+          No uploads, no drama. ⚡
+        </p>
       </section>
 
-      <section class="mode-grid" aria-label="Choose a mode">
-        <button class="mode-card" type="button" data-mode="replace">
-          <span class="paper-clip" aria-hidden="true"></span>
-          <span class="mode-visual" aria-hidden="true">
-            <span class="stack stack-replace">
-              <span class="stack-sheet stack-old">${sheetContent()}</span>
-              <span class="stack-sheet stack-new">${sheetContent()}</span>
-              <span class="stack-badge">${icon('swap', 16)}</span>
-            </span>
-          </span>
-          <span class="mode-body">
-            <span class="mode-title">Replace name page</span>
-            <span class="mode-desc">Swap page 1 for your name page. Page count stays the same.</span>
-          </span>
-          <span class="mode-go" aria-hidden="true">${icon('arrow-right', 20)}</span>
-        </button>
+      <section class="notebook-cards" aria-label="Choose a mode">
+        <article class="notebook-card notebook-card--left">
+          <h2 class="notebook-card-title">Replace name page</h2>
+          <p class="notebook-card-desc">Page 1 gets swapped with your image.</p>
+          <button class="notebook-btn notebook-btn--ink" type="button" data-mode="replace">
+            Replace page
+          </button>
+        </article>
 
-        <button class="mode-card" type="button" data-mode="add">
-          <span class="tape" aria-hidden="true"></span>
-          <span class="mode-visual" aria-hidden="true">
-            <span class="stack stack-add">
-              <span class="stack-sheet stack-old">${sheetContent()}</span>
-              <span class="stack-sheet stack-new">${sheetContent()}</span>
-              <span class="stack-badge stack-badge--add">+1</span>
-            </span>
-          </span>
-          <span class="mode-body">
-            <span class="mode-title">Add name page</span>
-            <span class="mode-desc">Insert your name page before page 1. Every original page stays.</span>
-          </span>
-          <span class="mode-go" aria-hidden="true">${icon('arrow-right', 20)}</span>
-        </button>
+        <article class="notebook-card notebook-card--right">
+          <h2 class="notebook-card-title">Add name page</h2>
+          <p class="notebook-card-desc">Your image goes in before page 1.</p>
+          <button class="notebook-btn notebook-btn--yellow" type="button" data-mode="add">
+            Add page
+          </button>
+        </article>
       </section>
-
-      <p class="trust-line">${icon('lock', 16)} Files never leave your device.</p>
     </main>
 
-    <footer class="home-foot">
-      <span>Made for assignments you’re allowed to submit.</span>
-      <span class="dot" aria-hidden="true">·</span>
-      <span>No account. No uploads. No tracking.</span>
+    <footer class="notebook-foot">
+      <span>Made by Kshitij Nikhare 🛠️</span>
     </footer>
   `;
 
-  root.querySelectorAll<HTMLButtonElement>('.mode-card').forEach((card) => {
-    const mode = card.dataset.mode as Mode;
-    card.addEventListener('click', () => actions.choose(mode));
+  root.querySelectorAll<HTMLButtonElement>('.notebook-btn').forEach((btn) => {
+    const mode = btn.dataset.mode as Mode;
+    btn.addEventListener('click', () => actions.choose(mode));
     const warm = () => actions.preload();
-    card.addEventListener('pointerenter', warm, { once: true });
-    card.addEventListener('pointerdown', warm, { once: true });
-    card.addEventListener('focus', warm, { once: true });
+    btn.addEventListener('pointerenter', warm, { once: true });
+    btn.addEventListener('pointerdown', warm, { once: true });
+    btn.addEventListener('focus', warm, { once: true });
   });
 
   return root;

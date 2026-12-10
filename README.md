@@ -99,3 +99,13 @@ Files never leave the browser. There is no backend, login, analytics, remote fon
 - HEIC photos work only where the browser can decode them (currently Safari). Elsewhere the app tells the user to export the photo as JPG.
 - PDFs over 50 MB are allowed but show a notice that creation may take longer.
 - Web Share is shown only when the browser supports sharing files.
+
+---
+
+Made by Kshitij Nikhare 🛠️
+
+## Deploy on Vercel
+
+- **Framework Preset**: Vite
+- **Build Command**: `npm run build`
+- **Output Directory**: `dist`

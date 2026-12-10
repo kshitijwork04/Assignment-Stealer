@@ -1,6 +1,6 @@
 # Current progress: Assignment Stealer
 
-Last updated: 10 Dec 2026
+Last updated: 11 Dec 2026
 
 ## Project summary
 A fast, premium, on-device PWA that puts a name page image on an assignment PDF the user is allowed to submit.
@@ -19,9 +19,9 @@ The full specification is in `prompt.md`.
 - PWA: `vite-plugin-pwa` generateSW, auto-update, precache includes `.mjs` so the PDF.js worker works offline; service worker registered only in production.
 - App icons and favicon are generated locally by `scripts/make-icons.mjs` (no image dependencies).
 - Error copy is centralised in `src/types.ts` so the main bundle does not import `pdf-lib`.
-- "College Desk" visual system: paper `#F3EEE2`, sheet `#FFFDF7`, ink `#1C1B19`, faded ink `#6B675E`, highlighter `#FFE14D`, red pen `#D9432F` and ballpoint blue `#2447B5`. Flat paper with a faint grain, 1.5 px ink rules, 4 px corners, solid offset shadows with no blur, left-aligned asymmetric layouts and at most one decoration per section.
+- Launch prep: emoji drop-shadow, `Made by Kshitij Nikhare 🛠️` footer/README, `logo.svg` copied to `public/favicon.svg` and header, IndexedDB `src/image/remember.ts` helper, WhatsApp/Instagram in-app browser banner, PWA `onNeedRefresh` update banner, and Open Graph / Twitter share metadata.
 - Bricolage Grotesque (headings), IBM Plex Sans (UI) and Caveat (three small margin notes only) are bundled locally; no network font requests.
-- Dark mode is a warm "night desk": `#191815` charcoal, cream text, the same highlighter and no purple.
+- Light-only theme (`color-scheme: light`): dark mode removed completely so the College Notebook look is always used regardless of system settings.
 - Theme-aware `*--ink` tokens keep small accent/success/error text above 4.5:1 in both themes. Red-pen `#D9432F` is reserved for large marks and strokes, with `--red-ink` used for small red copy.
 
 ## Done

@@ -44,10 +44,7 @@ Inputs in both modes: one image (the name page) and one PDF (the assignment). Ou
 
 ## 4. Design direction
 Feel: calm, sharp, expensive. Like a well-made native app, not a template.
-- Dark theme by default, with a light theme that follows the system setting.
-- Dark: background `#0B0C10`, surface `#15171E`, border `#262A35`, text `#F4F5F7`, muted `#9AA0AE`.
-- Accent: violet `#7C6CFF` to `#9D8CFF`. Success: `#3DDC97`. Error: `#FF6B6B`.
-- Light: background `#F7F7F9`, surface `#FFFFFF`, text `#14151A`.
+- Light-only College Notebook theme (`#EBDCB6` graph paper, `#FFF6DC` cards, `#FFCE0A` highlighter yellow, `#B81800` red pen, `#0F0E0C` ink), regardless of system colour scheme.
 - Type: Inter for UI, a tighter display weight for headings. Clear hierarchy, few sizes.
 - 8px spacing grid, 16 to 20px corner radius, soft layered shadows, 1px hairline borders.
 - Page thumbnails look like real paper with a slight stacked depth.
