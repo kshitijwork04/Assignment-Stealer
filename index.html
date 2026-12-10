@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Assignment Stealer — Your name page, in seconds.</title>
+    <meta
+      name="description"
+      content="Put your name page on an assignment PDF. Replace or add the first page. Files never leave your device."
+    />
+    <meta name="theme-color" content="#F3EEE2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#191815" media="(prefers-color-scheme: dark)" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Name Page" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <style>
+      :root {
+        color-scheme: light;
+        background: #f3eee2;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+          background: #191815;
+        }
+      }
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>
+      <p style="font-family: system-ui; padding: 24px">
+        This app needs JavaScript to put your name page on your PDF. Nothing is ever uploaded.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
