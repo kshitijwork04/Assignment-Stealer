@@ -22,9 +22,9 @@ export function createHomeView(actions: HomeActions): HTMLElement {
           <h1 class="sticky-headline" tabindex="-1">Who did the assignment?</h1>
         </div>
 
-        <p class="notebook-subtext">
-          Give your PDF a fresh first page. Add a new name page or replace an existing one.
-          No uploads, no drama. ⚡
+        <p class="red-note">
+          <span class="red-note-wavy">Let's not get into that.</span>
+          <span class="emoji-shadow">🖐🏻😶</span>
         </p>
       </section>
 
