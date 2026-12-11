@@ -927,6 +927,8 @@ img {
   font-size: 13px;
   line-height: 1.5;
   min-height: 19px;
+  font-family: var(--font-hand);
+  font-weight: 600;
 }
 
 .workspace-grid {
@@ -991,6 +993,8 @@ img {
   margin-top: 2px;
   color: var(--muted);
   font-size: 12.5px;
+  font-family: var(--font-hand);
+  font-weight: 600;
 }
 
 .step-state {
@@ -1740,6 +1744,8 @@ img {
   color: var(--muted);
   font-size: 14.5px;
   line-height: 1.55;
+  font-family: var(--font-hand);
+  font-weight: 600;
 }
 
 .done-grid {
@@ -2267,7 +2273,7 @@ img {
 
 .notebook-card-desc {
   margin: 0;
-  font-family: var(--font-body);
+  font-family: var(--font-hand);
   font-size: 15px;
   line-height: 1.5;
   color: var(--muted);
