@@ -2304,11 +2304,14 @@ img {
 
 .notebook-foot {
   border-top: 2px dashed var(--line);
-  padding-top: 16px;
+  padding-top: 20px;
   text-align: center;
-  font-family: var(--font-body);
-  font-size: 14px;
-  color: var(--muted);
+  font-family: var(--font-display);
+  font-size: clamp(13px, 1.8vw, 16px);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--text);
+  text-transform: uppercase;
 }
 
 @media (max-width: 720px) {

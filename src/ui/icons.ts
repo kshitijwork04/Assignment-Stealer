@@ -50,12 +50,5 @@ export function icon(name: IconName, size = 20, className = ''): string {
 }
 
 export function brandMark(size = 30): string {
-  return `<svg class="brand-mark" width="${size}" height="${size}" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-    <rect x=".75" y=".75" width="30.5" height="30.5" rx="4" fill="#1C1B19" />
-    <rect x="9" y="6.5" width="14" height="19" rx="1.5" fill="#FFFDF7" />
-    <rect x="11.5" y="10" width="9" height="3" fill="#FFE14D" />
-    <rect x="11.5" y="15.2" width="8" height="1.2" rx=".6" fill="#6B675E" />
-    <rect x="11.5" y="18" width="5.5" height="1.2" rx=".6" fill="#6B675E" />
-    <path d="M11.5 22.5l2.2 2.2 4.8-5" fill="none" stroke="#D9432F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-  </svg>`;
+  return `<img src="./logo.png" width="${size}" height="${size}" class="brand-mark" alt="" />`;
 }

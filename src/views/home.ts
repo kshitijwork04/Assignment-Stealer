@@ -11,7 +11,7 @@ export function createHomeView(actions: HomeActions): HTMLElement {
 
   root.innerHTML = `
     <header class="notebook-header">
-      <img src="./favicon.svg" alt="" width="28" height="28" class="notebook-logo" />
+      <img src="./logo.png" alt="" width="28" height="28" class="notebook-logo" />
       <span class="notebook-brand">Assignment Stealer</span>
     </header>
 
