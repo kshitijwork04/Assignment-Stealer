@@ -2211,11 +2211,11 @@ img {
 .notebook-subtext {
   margin: 0;
   max-width: 520px;
-  font-family: var(--font-body);
-  font-weight: 400;
-  font-size: 18px;
-  line-height: 1.55;
-  color: var(--muted);
+  font-family: var(--font-hand);
+  font-weight: 600;
+  font-size: clamp(22px, 3vw, 26px);
+  line-height: 1.35;
+  color: var(--text);
 }
 
 .notebook-cards {
