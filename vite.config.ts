@@ -25,7 +25,7 @@ export default defineConfig({
       includeAssets: ['favicon.svg', 'icons/*.png'],
       manifest: {
         name: 'Assignment Stealer',
-        short_name: 'Assignment',
+        short_name: 'Assignment Stealer',
         description: 'Put your name page on an assignment PDF. On-device, private, fast.',
         theme_color: '#EBDCB6',
         background_color: '#EBDCB6',
